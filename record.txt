@@ -1,0 +1,3 @@
+Laiba: 1
+Faiza: 1
+Hafsa: 2
